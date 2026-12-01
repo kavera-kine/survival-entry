@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-start.jpg",
+    "query": "?shot=start&seed=1"
+  },
+  {
+    "name": "2-gather.jpg",
+    "query": "?shot=gather&seed=1"
+  },
+  {
+    "name": "3-craft.jpg",
+    "query": "?shot=craft&seed=1"
+  },
+  {
+    "name": "4-night.jpg",
+    "query": "?shot=night&seed=1"
+  }
+]
